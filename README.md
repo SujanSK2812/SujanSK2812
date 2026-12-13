@@ -168,7 +168,7 @@ I am a passionate **Backend Developer** and **Software Engineer** specializing i
   <a href="https://sujansk2812.github.io/s-portfolio" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
   </a>
-  
+  &nbsp;
  
   &nbsp;
   <a href="https://leetcode.com/u/Sujan_2812/" target="_blank">
