@@ -170,11 +170,7 @@ I am a passionate **Backend Developer** and **Software Engineer** specializing i
   </a>
   &nbsp;
  
-  &nbsp;
-  <a href="https://leetcode.com/u/Sujan_2812/" target="_blank">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
-  </a>
-  &nbsp;
+
   <a href="mailto:sujanshettysk28@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
