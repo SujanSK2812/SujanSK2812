@@ -16,7 +16,7 @@
       <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
     </a>
     
-    <a href="https://leetcode.com/u/Sujan_2812/" target="_blank">
+  <a href="https://leetcode.com/u/Sujan_2812/" target="_blank">
       <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
     </a>
     <a href="mailto:sujanshettysk28@gmail.com">
